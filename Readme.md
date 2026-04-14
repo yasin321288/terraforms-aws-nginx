@@ -1,8 +1,8 @@
-# Terraform AWS Nginx Infrastructure Project 🚀
+# Terraform AWS Nginx Infrastructure Project 
 
 This project provisions AWS infrastructure using Terraform and automatically deploys an Nginx web server inside a Docker container on an EC2 instance.
 
-## 📌 Features
+## Features
 
 - Create custom VPC
 - Create Subnet
@@ -17,7 +17,7 @@ This project provisions AWS infrastructure using Terraform and automatically dep
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Terraform
 - AWS (EC2, VPC, Subnet, Security Group, Route Table, IGW)
@@ -27,7 +27,7 @@ This project provisions AWS infrastructure using Terraform and automatically dep
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 .
