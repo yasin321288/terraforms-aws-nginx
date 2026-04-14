@@ -42,6 +42,8 @@ This project provisions AWS infrastructure using Terraform and automatically dep
 ```
 
 ## output
-
+ip_adds:8080
 ![App](imgs/ip8080.png)
+
+terminal
 ![App](imgs/terminal.png)
